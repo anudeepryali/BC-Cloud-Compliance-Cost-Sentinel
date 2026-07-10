@@ -84,7 +84,7 @@ def generate_markdown_report(audit_results):
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     
     with open(REPORT_FILE, 'w', encoding='utf-8') as f:
-        f.write(f"# ☁️ Cloud Optimization & Compliance Report\n")
+        f.write(f"# Cloud Optimization & Compliance Report\n")
         f.write(f"**Audit Date:** {timestamp}\n")
         f.write(f"**Resources Scanned:** {audit_results['total_scanned']}\n\n")
         
